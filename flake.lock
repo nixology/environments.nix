@@ -66,11 +66,11 @@
         "core": "core"
       },
       "locked": {
-        "lastModified": 1795107592,
-        "narHash": "sha256-Aq+osTg+vATOwz+k/yfAC/i7EdNcWkNEhlUxKx0ICI8=",
+        "lastModified": 1795193900,
+        "narHash": "sha256-+nlRo3ptCbCceVVDkFVNaZL+qKMXJ2dkhdyjuS8txYw=",
         "owner": "nixology",
         "repo": "flake.nix",
-        "rev": "3157e9c78cdbe1357939e9cdeab04730f7be06d1",
+        "rev": "b5dd8ab1a530afccff1e7a3c618b527000760d22",
         "type": "github"
       },
       "original": {
